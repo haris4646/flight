@@ -1,0 +1,94 @@
+/* Reset and basic styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #87CEEB, #E0F6FF);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.game-container {
+    text-align: center;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.instructions {
+    color: #666;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+/* Canvas border */
+#gameCanvas {
+    border: 3px solid #333;
+    background: #87CEEB;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Game over screen */
+.game-over {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.9);
+    color: white;
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+    min-width: 300px;
+}
+
+.game-over h2 {
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+.game-over p {
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+#finalScore {
+    color: #FFD700;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+/* Restart button */
+#restartBtn {
+    background: #4CAF50;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#restartBtn:hover {
+    background: #45a049;
+}
+
+/* Hidden class */
+.hidden {
+    display: none;
+}
